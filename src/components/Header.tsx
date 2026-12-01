@@ -34,11 +34,11 @@ export function Header({
 
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-900/10 bg-[#faf9f6]/88 backdrop-blur-md transition-colors duration-300 dark:border-zinc-100/10 dark:bg-[#111113]/88">
-      <div className="mx-auto flex h-[72px] max-w-[1160px] items-center justify-between px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto flex h-[72px] max-w-[1160px] items-center justify-between gap-2 px-4 sm:px-8 lg:px-12">
         {/* Brand Wordmark */}
         <a
           href="#top"
-          className="group inline-flex min-h-[44px] shrink-0 items-center gap-2.5 text-zinc-900 transition-opacity hover:opacity-85 dark:text-zinc-100"
+          className="group inline-flex min-h-[44px] shrink-0 items-center gap-2 text-zinc-900 transition-opacity hover:opacity-85 sm:gap-2.5 dark:text-zinc-100"
         >
           <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-zinc-900/15 bg-white font-mono text-xs font-medium tracking-tight text-zinc-900 transition-colors group-hover:border-[#9a7b3e]/60 dark:border-zinc-100/15 dark:bg-[#18181b] dark:text-zinc-100 dark:group-hover:border-[#d4b46a]/60">
             {profile.monogram}
@@ -81,7 +81,7 @@ export function Header({
               type="button"
               onClick={() => onLanguageChange('en')}
               aria-pressed={language === 'en'}
-              className={`min-h-[38px] min-w-[40px] cursor-pointer rounded-md px-2.5 font-mono text-xs font-medium tracking-wide transition-colors duration-200 ${
+              className={`min-h-[36px] min-w-[34px] cursor-pointer rounded-md px-2 font-mono text-xs font-medium tracking-wide transition-colors duration-200 sm:min-h-[38px] sm:min-w-[40px] sm:px-2.5 ${
                 language === 'en'
                   ? 'bg-zinc-900 text-[#faf9f6] dark:bg-zinc-100 dark:text-zinc-950'
                   : 'text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100'
@@ -93,7 +93,7 @@ export function Header({
               type="button"
               onClick={() => onLanguageChange('es')}
               aria-pressed={language === 'es'}
-              className={`min-h-[38px] min-w-[40px] cursor-pointer rounded-md px-2.5 font-mono text-xs font-medium tracking-wide transition-colors duration-200 ${
+              className={`min-h-[36px] min-w-[34px] cursor-pointer rounded-md px-2 font-mono text-xs font-medium tracking-wide transition-colors duration-200 sm:min-h-[38px] sm:min-w-[40px] sm:px-2.5 ${
                 language === 'es'
                   ? 'bg-zinc-900 text-[#faf9f6] dark:bg-zinc-100 dark:text-zinc-950'
                   : 'text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100'

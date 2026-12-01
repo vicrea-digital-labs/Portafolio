@@ -53,12 +53,12 @@ export function WorkSection({ content }: WorkSectionProps) {
         {/* Asymmetric Project Grid: 12-col split -> 7/5 pair -> 5/7 reversed pair */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-12 lg:gap-8">
           {featured && (
-            <article className="card-elevate rounded-[1.25rem] border border-zinc-900/10 bg-white p-6 sm:p-8 md:col-span-12 dark:border-zinc-100/10 dark:bg-[#18181b]">
-              <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12">
-                <div className="lg:col-span-7">
+            <article className="card-elevate overflow-hidden rounded-[1.25rem] border border-zinc-900/10 bg-white p-5 sm:p-8 md:col-span-12 dark:border-zinc-100/10 dark:bg-[#18181b]">
+              <div className="grid grid-cols-1 items-stretch gap-6 sm:gap-8 lg:grid-cols-12">
+                <div className="min-w-0 lg:col-span-7">
                   <ProjectVisual project={featured} featured />
                 </div>
-                <div className="flex flex-col justify-between lg:col-span-5">
+                <div className="flex min-w-0 flex-col justify-between lg:col-span-5">
                   <div>
                     <div className="flex items-center justify-between font-mono text-xs text-zinc-500">
                       <span>
@@ -158,9 +158,9 @@ export function WorkSection({ content }: WorkSectionProps) {
           })}
 
           {sixth && (
-            <article className="card-elevate rounded-[1.25rem] border border-zinc-900/10 bg-white p-6 sm:p-8 md:col-span-12 dark:border-zinc-100/10 dark:bg-[#18181b]">
-              <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12">
-                <div className="order-2 flex flex-col justify-between lg:order-1 lg:col-span-5">
+            <article className="card-elevate overflow-hidden rounded-[1.25rem] border border-zinc-900/10 bg-white p-5 sm:p-8 md:col-span-12 dark:border-zinc-100/10 dark:bg-[#18181b]">
+              <div className="grid grid-cols-1 items-stretch gap-6 sm:gap-8 lg:grid-cols-12">
+                <div className="order-2 flex min-w-0 flex-col justify-between lg:order-1 lg:col-span-5">
                   <div>
                     <div className="flex items-center justify-between font-mono text-xs text-zinc-500">
                       <span>
@@ -199,7 +199,7 @@ export function WorkSection({ content }: WorkSectionProps) {
                   </div>
                 </div>
 
-                <div className="order-1 lg:order-2 lg:col-span-7">
+                <div className="order-1 min-w-0 lg:order-2 lg:col-span-7">
                   <ProjectVisual project={sixth} featured />
                 </div>
               </div>
